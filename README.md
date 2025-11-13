@@ -12,12 +12,12 @@ Click the Code button, then click on "Download ZIP"
 # Execution
 Run Memory Game.exe, located in Memory Game\Memory Game\bin\Debug
 
-# Usage
-• Enter your name in the name field. Then, click the Start button.
+# How to Play
+1. Enter your name in the name field. Then, click the Start button.
 
-• All the cards will be revealed for 3 seconds, giving you a chance to memorize as many pairs as possible.
+2. All the cards will be revealed for 3 seconds, giving you a chance to memorize as many pairs as possible.
 
-• After 3 seconds, the cards will close. Try to find all the matching pairs!
+3. After 3 seconds, the cards will close. Try to find all the matching pairs!
 
 # Other Features
 
