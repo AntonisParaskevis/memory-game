@@ -7,7 +7,7 @@ An educational memory game.
 • .NET Framework 4.7.2 or newer
 
 # Download
-Click the Code button, then click on "Download ZIP"
+Click the Code button, then click on "Download ZIP".
 
 # Execution
 Run Memory Game.exe, located in Memory Game\Memory Game\bin\Debug
